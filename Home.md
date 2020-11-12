@@ -1,4 +1,4 @@
 Documentación de transifex-tools - Documentatión of transifex-tools
 
-Español
-English
+* [Español](https://github.com/igatjens/transifex-tools/wiki/Espanol)
+* English
