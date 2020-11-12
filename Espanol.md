@@ -5,7 +5,7 @@
   * [Configuración de conexión del cliente](#configuraci-n-de-conexi-n-del-cliente)
 - [Repositorio de traducciones](#repositorio-de-traducciones)
   * [Crear repositorio](#crear-repositorio)
-  * [Archivos de configuración](#archivos-de-configuraci-n)
+  * [Archivos de configuración](#archivos-de-configuración)
     + [project.conf](#projectconf)
     + [os_translations.conf](#os-translationsconf)
 
