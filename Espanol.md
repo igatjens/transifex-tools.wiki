@@ -64,6 +64,12 @@ Luego, para dar permisos de ejecución a los scripts, ejecute el siguiente coman
 
 ## Archivos de configuración
 
+Los archivos de configuración son los siguientes:
+
+1. project.conf: Lista de proyectos.
+2. .tx/config: Lista de los recursos configurados en project.conf.
+3. os_translations.conf: Lista con la ubicación de los archivos de las traducciones en el sistema.
+
 ### project.conf
 
 Es la lista de los proyectos que serán descargados.
@@ -104,4 +110,8 @@ Recuerde que Transifex está organizado con la siguiente jerarquía.
           |--Idioma
 
 
+### .tx/config
+
+
 ### os_translations.conf
+
