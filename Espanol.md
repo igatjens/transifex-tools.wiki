@@ -25,6 +25,7 @@ Se instala con los siguiente comandos.
 `sudo pip install transifex-client`
 
 ## Actualización
+
 Para actualizar el cliente, ejecute:
 
 `pip install --upgrade transifex-client`
@@ -32,3 +33,40 @@ Para actualizar el cliente, ejecute:
 También puede ver qué versión del cliente está ejecutando actualmente con este comando:
 
 `tx --version`
+
+## Configuración de conexión del cliente
+
+Ejecute el siguiente comando y pegue el token de transifex cuando lo solicite.
+
+`tx init --skipsetup`
+
+El archivo **`~/.transifexrc`** contiene el token y sus credenciales de acceso a transifex, sea cuidadoso y no lo comparta con nadie.
+
+# Repositorio de traducciones
+
+El repositorio de traducciones es simplemente una carpeta que contiene los archivos de configuración, los script (ejecutables) y las traducciones.
+
+## Crear repositorio
+
+Cree una carpeta donde vaya a guardar las traducciones y descargue el software de transifex-tools con el siguiente comando.
+
+`git clone https://github.com/igatjens/transifex-tools.git`
+
+Luego, para dar permisos de ejecución a los scripts, ejecute el siguiente comando.
+
+`cd transifex-tools/ && chmod +x *.sh`
+
+## Archivos de configuración
+### project.conf
+Es un archivo de texto que contiene el nombre del proyecto en Transifex y la URL correspondiente en el siguiente formato.
+
+`Nombre del proyecto = URL`
+
+Recuerde que Transifex está organizado con la siguiente jerarquía.
+Equipo
+  |--Proyecto
+     |--Recursos
+        |--Idioma
+
+
+### os_translations.conf
