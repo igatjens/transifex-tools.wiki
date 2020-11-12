@@ -77,7 +77,7 @@ Transifex está organizado con la siguiente jerarquía.
 Los archivos de configuración son los siguientes:
 
 1. project.conf: Lista de proyectos.
-2. .tx/config: Lista de los recursos configurados en project.conf.
+2. .tx/config: Lista de los recursos contenidos en los proyectos.
 3. os_translations.conf: Lista con la ubicación de los archivos de las traducciones en el sistema.
 
 ### project.conf
