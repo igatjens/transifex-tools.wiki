@@ -1,7 +1,13 @@
 - [Obtener token](#obtener-token)
 - [Cliente de transifex](#cliente-de-transifex)
-  * [Instalación](#instalación)
-  * [Actualización](#actualización)
+  * [Instalación](#instalaci-n)
+  * [Actualización](#actualizaci-n)
+  * [Configuración de conexión del cliente](#configuraci-n-de-conexi-n-del-cliente)
+- [Repositorio de traducciones](#repositorio-de-traducciones)
+  * [Crear repositorio](#crear-repositorio)
+  * [Archivos de configuración](#archivos-de-configuraci-n)
+    + [project.conf](#projectconf)
+    + [os_translations.conf](#os-translationsconf)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -57,16 +63,33 @@ Luego, para dar permisos de ejecución a los scripts, ejecute el siguiente coman
 `cd transifex-tools/ && chmod +x *.sh`
 
 ## Archivos de configuración
+
 ### project.conf
-Es un archivo de texto que contiene el nombre del proyecto en Transifex y la URL correspondiente en el siguiente formato.
+
+Es la lista de los proyectos se configurarán para ser descargados.
+Cada línea del archivo contiene el nombre del proyecto en Transifex y la URL correspondiente en el siguiente formato.
 
 `Nombre del proyecto = URL`
 
+Por ejemplo.
+
+`Deepin Text Editor = https://www.transifex.com/linuxdeepin/deepin-editor`
+
+Esta lista debe ser generada y actualizada a mano, escribiendo el nombre del proyecto y copiando la URL del navegador. El formato de la URL es:
+
+`https://www.transifex.com/equipo/proyecto`
+
+
+
 Recuerde que Transifex está organizado con la siguiente jerarquía.
-Equipo
-  |--Proyecto
-     |--Recursos
-        |--Idioma
+
+    Equipo
+
+    |--Proyecto
+
+       |--Recursos
+
+          |--Idioma
 
 
 ### os_translations.conf
