@@ -1,7 +1,7 @@
 - [Obtener token](#obtener-token)
 - [Cliente de transifex](#cliente-de-transifex)
-  * [Instalación](#instalaci-n)
-  * [Actualización](#actualizaci-n)
+  * [Instalación](#instalación)
+  * [Actualización](#actualización)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
