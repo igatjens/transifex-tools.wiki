@@ -71,15 +71,27 @@ Cada línea del archivo contiene el nombre del proyecto en Transifex y la URL co
 
 `Nombre del proyecto = URL`
 
-Por ejemplo.
+Esta lista debe ser generada y actualizada a mano, escribiendo el nombre del proyecto y copiando la URL del navegador.
 
-`Deepin Text Editor = https://www.transifex.com/linuxdeepin/deepin-editor`
+![navegador](https://raw.githubusercontent.com/igatjens/transifex-tools/master/screenshot/navegador_0001.png)
 
-Esta lista debe ser generada y actualizada a mano, escribiendo el nombre del proyecto y copiando la URL del navegador. El formato de la URL es:
+El formato de la URL es:
 
 `https://www.transifex.com/equipo/proyecto`
 
+**Ejemplo**
 
+Si copia alguna de las siguientes URL desde el navegador
+
+`https://www.transifex.com/linuxdeepin/deepin-editor/dashboard/`
+
+`https://www.transifex.com/linuxdeepin/deepin-editor/language/es/`
+
+`https://www.transifex.com/linuxdeepin/deepin-editor/translate/#es/deepin-editor/159903280`
+
+Solo debe conservar
+
+`https://www.transifex.com/linuxdeepin/deepin-editor`
 
 Recuerde que Transifex está organizado con la siguiente jerarquía.
 
