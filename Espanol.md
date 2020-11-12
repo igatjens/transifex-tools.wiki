@@ -5,11 +5,13 @@
   * [Configuración de conexión del cliente](#configuraci-n-de-conexi-n-del-cliente)
 - [Repositorio de traducciones](#repositorio-de-traducciones)
   * [Crear repositorio](#crear-repositorio)
-  * [Archivos de configuración](#archivos-de-configuración)
+  * [Archivos de configuración](#archivos-de-configuraci-n)
     + [project.conf](#projectconf)
+    + [.tx/config](#tx-config)
     + [os_translations.conf](#os-translationsconf)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 # Obtener token
