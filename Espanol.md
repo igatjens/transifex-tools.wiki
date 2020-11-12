@@ -64,6 +64,16 @@ Luego, para dar permisos de ejecución a los scripts, ejecute el siguiente coman
 
 ## Archivos de configuración
 
+Transifex está organizado con la siguiente jerarquía.
+
+    Equipo
+
+    |--Proyecto
+
+       |--Recursos
+
+          |--Idioma
+
 Los archivos de configuración son los siguientes:
 
 1. project.conf: Lista de proyectos.
@@ -99,19 +109,6 @@ Solo debe conservar
 
 `https://www.transifex.com/linuxdeepin/deepin-editor`
 
-Recuerde que Transifex está organizado con la siguiente jerarquía.
-
-    Equipo
-
-    |--Proyecto
-
-       |--Recursos
-
-          |--Idioma
-
-
 ### .tx/config
 
-
 ### os_translations.conf
-
