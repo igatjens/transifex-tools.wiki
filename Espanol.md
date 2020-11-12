@@ -1,3 +1,11 @@
+- [Obtener token](#obtener-token)
+- [Cliente de transifex](#cliente-de-transifex)
+  * [Instalación](#instalaci-n)
+  * [Actualización](#actualizaci-n)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Obtener token
 
 Lo primero que debe hacer es obtener un token para iniciar sesión en transifex desde la terminal. El cliente necesita un token API Transifex para autenticarse. Si aún no tiene un token, puede generar uno en https://www.transifex.com/user/settings/api/.
