@@ -66,12 +66,12 @@ Luego, para dar permisos de ejecución a los scripts, ejecute el siguiente coman
 
 ### project.conf
 
-Es la lista de los proyectos se configurarán para ser descargados.
+Es la lista de los proyectos que serán descargados.
 Cada línea del archivo contiene el nombre del proyecto en Transifex y la URL correspondiente en el siguiente formato.
 
 `Nombre del proyecto = URL`
 
-Esta lista debe ser generada y actualizada a mano, escribiendo el nombre del proyecto y copiando la URL del navegador.
+Esta lista debe ser generada y actualizada a mano, escribiendo el nombre del proyecto y copiando la URL desde el navegador.
 
 ![navegador](https://raw.githubusercontent.com/igatjens/transifex-tools/master/screenshot/navegador_0001.png)
 
