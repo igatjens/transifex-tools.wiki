@@ -56,7 +56,7 @@ El repositorio de traducciones es simplemente una carpeta que contiene los archi
 
 ## Crear repositorio
 
-Cree una carpeta donde vaya a guardar las traducciones y descargue el software de transifex-tools con el siguiente comando.
+Cree una carpeta donde vaya a guardar las traducciones, abra una terminal en esa carpeta y descargue el software de transifex-tools con el siguiente comando.
 
 `git clone https://github.com/igatjens/transifex-tools.git`
 
